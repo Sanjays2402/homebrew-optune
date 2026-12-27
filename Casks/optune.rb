@@ -1,6 +1,6 @@
 cask "optune" do
-  version "0.9.0"
-  sha256 "44db2164135d88ed5038c09405e7447c610eb72cc3bd0bfcf2d2bb16b4522426"
+  version "0.10.0"
+  sha256 "1e36bcfe53f6242258275ffda67b415d67c14ea8c200a6097e2981268eef1380"
 
   url "https://github.com/Sanjays2402/optune/releases/download/v#{version}/Optune-#{version}.dmg"
   name "Optune"
